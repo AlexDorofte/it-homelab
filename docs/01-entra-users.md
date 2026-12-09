@@ -8,3 +8,4 @@
 
 
 <img width="1829" height="1271" alt="Create new user" src="https://github.com/user-attachments/assets/ee4d9baf-6c54-4eb6-af05-be3f861f0796" />
+<img width="1827" height="1271" alt="Adding new user to a group" src="https://github.com/user-attachments/assets/c91eba44-6459-4381-89ea-2c44c111040f" />
