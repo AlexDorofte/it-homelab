@@ -2,28 +2,29 @@
 
 **Problem:** the VM showed in Entra but the Intune device list was empty.
 
+![Empty Intune device list](intune_empty.png)
+
 ## What I checked
 1. The device appeared in Entra under All devices
 2. James had the Intune licence
 3. MDM user scope was set to All
 
+All three were correct, so the settings weren't the cause.
+
+## Cause
+I had joined the device to the tenant *before* the Intune licence and MDM scope were set up, so it never enrolled automatically.
+
 ## The fix
-The device had joined *before* the licence and MDM scope were ready, so it never enrolled automatically.
+1. [Tried forcing enrollment with a command, but it needed an administrator prompt.]
+2. Deleted the old device from Entra and deleted the VM
+3. Created the VM again and installed Windows 11 Pro
+4. Chose "Set up for work or school" and signed in as James
+5. This time the licence and MDM scope were already in place, and the device appeared under Devices > Windows in Intune
 
-1. Opened Command Prompt **as administrator** (the first attempt failed with "this procedure requires elevation")
-2. Ran this command:
-
-```
-%windir%\system32\deviceenroller.exe /c /AutoEnrollMDM
-```
-
-3. Waited about [10-15] minutes
-4. The device appeared under Devices > Windows in Intune
-
-<img width="1493" height="443" alt="Intune device" src="https://github.com/user-attachments/assets/2d986bbb-2be1-4af7-83d5-56a163f86b0d" />
+<img width="1493" height="443" alt="Intune device" src="https://github.com/user-attachments/assets/d278e203-6295-47cc-bb3c-8e32522eecf9" />
 
 
 ## What I learned
-- Joining a device and enrolling it in Intune are two different things
-- Licence, MDM scope and the order of setup all matter
-- "Requires elevation" means the command needs an administrator prompt
+- Joining a device and enrolling it in Intune are different things
+- Order matters: licence and MDM scope first, then join the device
+- If a setup is wrong from the start, rebuilding can be faster than repairing it
