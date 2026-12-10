@@ -8,7 +8,8 @@
 4. Installed Windows 11 Pro without a product key (it runs unactivated)
 5. Took a snapshot of the clean install
 
-<img width="957" height="839" alt="New VM" src="https://github.com/user-attachments/assets/62b58c77-c5c6-4ad8-b090-06ebb896aeae" />
+![Uploading Screenshot 2025-09-02 165217.png…]()
+
 
 
 
