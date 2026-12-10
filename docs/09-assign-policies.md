@@ -13,6 +13,8 @@
 4. Added the setting [Microsoft Edge] with the value [https://www.google.com]
 5. Assigned it to the IT group
 6. Synced the device and waited for the status
+<img width="836" height="1196" alt="Confirmation of profile policy" src="https://github.com/user-attachments/assets/54ea3590-ab7e-45fa-a2b0-60911935f83f" />
+
 
 <img width="1480" height="406" alt="Policy list" src="https://github.com/user-attachments/assets/9c597960-451a-4ab2-9943-53bc1b238644" />
 
