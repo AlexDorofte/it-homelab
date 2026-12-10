@@ -2,7 +2,6 @@
 
 **Problem:** the VM showed in Entra but the Intune device list was empty.
 
-![Empty Intune device list](intune_empty.png)
 
 ## What I checked
 1. The device appeared in Entra under All devices
