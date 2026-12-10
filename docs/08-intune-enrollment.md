@@ -15,7 +15,7 @@ All three were correct, so the settings weren't the cause.
 I had joined the device to the tenant *before* the Intune licence and MDM scope were set up, so it never enrolled automatically.
 
 ## The fix
-1. [Tried forcing enrollment with a command, but it needed an administrator prompt.]
+1. Tried forcing enrollment with a command, but it needed an administrator prompt
 2. Deleted the old device from Entra and deleted the VM
 3. Created the VM again and installed Windows 11 Pro
 4. Chose "Set up for work or school" and signed in as James
