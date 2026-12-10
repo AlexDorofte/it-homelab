@@ -4,7 +4,7 @@
 
 1. My PC runs Windows 11 Home, which has no Hyper-V, so I used VirtualBox
 2. Downloaded the Windows 11 ISO from Microsoft
-3. Created the VM with [6 GB] RAM, [4] CPUs and a [64 GB] disk
+3. Created the VM with [6 GB] RAM, [4] CPUs and a [80 GB] disk
 4. Installed Windows 11 Pro without a product key (it runs unactivated)
 5. Took a snapshot of the clean install
 
