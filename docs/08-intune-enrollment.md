@@ -17,6 +17,11 @@ I had joined the device to the tenant *before* the Intune licence and MDM scope 
 1. Tried forcing enrollment with a command, but it needed an administrator prompt
 2. Deleted the old device from Entra and deleted the VM
 3. Created the VM again and installed Windows 11 Pro
+
+<img width="957" height="839" alt="New VM" src="https://github.com/user-attachments/assets/6e1e7857-ea78-4bb5-bbdf-b9f6b1718773" />
+
+
+
 4. Chose "Set up for work or school" and signed in as James
 5. This time the licence and MDM scope were already in place, and the device appeared under Devices > Windows in Intune
 
