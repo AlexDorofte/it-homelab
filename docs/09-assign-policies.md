@@ -18,6 +18,8 @@
 
 <img width="1480" height="406" alt="Policy list" src="https://github.com/user-attachments/assets/9c597960-451a-4ab2-9943-53bc1b238644" />
 
+<img width="1494" height="748" alt="Device sync" src="https://github.com/user-attachments/assets/6f2ed2b8-8819-48f4-a92f-503d64a376e1" />
+
 
 ## Result
 
