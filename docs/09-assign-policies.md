@@ -1,0 +1,26 @@
+# How I created and deployed an Intune policy
+
+**Scenario:** the company wants all work devices to default the Microsoft Edge homepage to https://www.google.com
+
+1. Opened Intune, Devices > Configuration > Create > New policy
+<img width="1489" height="1006" alt="Create new policy" src="https://github.com/user-attachments/assets/41712570-4b88-4c10-89e8-6b9e225fce20" />
+
+2. Chose Windows 10 and later, Settings catalog
+<img width="584" height="262" alt="Create a profile for policies" src="https://github.com/user-attachments/assets/0d5bd060-b5f3-4c9f-b258-29556a39ba1b" />
+
+
+3. Named it "lab - microsoft edge homepage policy"
+4. Added the setting [Microsoft Edge] with the value [https://www.google.com]
+5. Assigned it to the IT group
+6. Synced the device and waited for the status
+
+<img width="1480" height="406" alt="Policy list" src="https://github.com/user-attachments/assets/9c597960-451a-4ab2-9943-53bc1b238644" />
+
+
+## Result
+
+
+
+## What I learned
+- Policies are assigned to groups, not to individual users
+- A policy takes a few minutes to reach the device
