@@ -22,6 +22,8 @@
 
 
 ## Result
+<img width="980" height="283" alt="Successful policy deploy intune" src="https://github.com/user-attachments/assets/5236551e-95af-440e-a1cd-fd2c4e162111" />
+<img width="1071" height="872" alt="Successful policy deploy" src="https://github.com/user-attachments/assets/6be54868-8f9b-44f6-a83c-a3365a20d9fc" />
 
 
 
