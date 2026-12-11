@@ -8,7 +8,7 @@
 4. Installed Windows 11 Pro without a product key (it runs unactivated)
 5. Took a snapshot of the clean install
 
-![Uploading Screenshot 2025-09-02 165217.png…]()
+
 
 
 
