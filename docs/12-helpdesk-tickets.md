@@ -2,7 +2,6 @@
 
 **Note:** these are lab scenarios with fake users. Tickets 2-7 were solved using real tasks in my lab tenant. Tickets 8-11 are simulated troubleshooting.
 
-![Queue before](jira_queue_before.png)
 
 ## Ticket summary
 
