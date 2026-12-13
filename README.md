@@ -32,7 +32,7 @@ A simulated IT environment for a fictional 10-person company, built to practise 
 - [Join a device to the tenant](docs/06-join-device-to-tenant.md)
 - [Assign an Intune licence](docs/07-assign-intune-licence.md)
 - [Intune enrollment troubleshooting](docs/08-intune-enrollment.md)
-- [Intune policy](docs/09-intune-policy.md)
+- [Intune policy](docs/09-assign-policies.md)
 - [App deployment](docs/10-intune-app-deployment.md)
 
 **Helpdesk (Jira Service Management)**
